@@ -25,8 +25,8 @@ header{padding:20px;text-align:center;position:sticky;top:0;background:#0a0a0a;b
 .filters{display:flex;gap:12px;justify-content:center;padding:25px 15px 5px;flex-wrap:wrap}
 .filters button{background:#161616;color:#fff;border:1px solid #333;padding:12px 28px;border-radius:30px;font-size:16px;font-weight:bold;cursor:pointer}
 .filters button.active{background:#c9a45c;color:#000;border-color:#c9a45c}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;padding:25px;max-width:1100px;margin:auto}
-.card{background:#161616;border:1px solid #262626;border-radius:22px;overflow:hidden;text-align:center;padding-bottom:22px}
+.products{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:15px 22px 35px}
+.card{flex:0 0 82%;max-width:430px;scroll-snap-align:center;box-shadow:0 0 0 5px #0a0a0a,0 0 0 6px #5c4a24;background:#161616;border:1px solid #262626;border-radius:22px;overflow:hidden;text-align:center;padding-bottom:22px}
 .card img{width:100%;height:340px;object-fit:cover;object-position:top}
 .card h3{margin:18px 10px 8px}
 .price{color:#c9a45c;margin-bottom:14px;font-size:18px;font-weight:bold}
@@ -35,13 +35,13 @@ header{padding:20px;text-align:center;position:sticky;top:0;background:#0a0a0a;b
 .sizes button.selected{background:#fff;color:#000}
 .order{background:#25D366;color:#fff;border:none;padding:13px 26px;border-radius:25px;font-weight:bold;font-size:16px;cursor:pointer}
 footer{text-align:center;padding:45px;color:#777}
-</style>
+.ornament{color:#c9a45c;letter-spacing:8px;margin:12px 0}.marquee{overflow:hidden;white-space:nowrap;background:#c9a45c;color:#000;font-weight:900;padding:10px 0}.marquee div{display:inline-block;animation:move 18s linear infinite}@keyframes move{to{transform:translateX(50%)}}.features{display:flex;gap:14px;overflow-x:auto;padding:10px 22px 35px}.feature{flex:0 0 70%;max-width:300px;text-align:center;border:1px solid #333;border-radius:20px;padding:24px 15px;background:#101010}.feature h3{color:#c9a45c;margin:10px 0}</style>
 </head>
 <body>
 <div id="intro" onclick="this.style.display='none'"><div class="logo-intro">VEXO</div><div class="line"></div><p>الأناقة تبدأ من هنا</p></div>
 <header><div class="logo">VEXO</div></header>
-<section class="hero"><h1>الأناقة تبدأ من هنا</h1><p>بدل وبلاطي رجالي فاخرة</p><a class="btn" href="#shop">تسوق دلوقتي</a></section>
-<h2 class="title" id="shop">تشكيلة VEXO</h2>
+<section class="hero"><div class="ornament">✦ ◆ ✦ ◆ ✦</div><h1>الأناقة تبدأ من هنا</h1><p>بدل وبلاطي رجالي فاخرة</p><a class="btn" href="#shop">تسوق دلوقتي</a><div class="ornament">✦ ◆ ✦ ◆ ✦</div></section><div class="marquee"><div>VEXO ✦ بدل فاخرة ✦ بلاطي شتوي ✦ توصيل لكل المحافظات ✦ VEXO ✦ بدل فاخرة ✦ بلاطي شتوي ✦ توصيل لكل المحافظات ✦ </div></div>
+<h2 class="title" id="shop">✦ تشكيلة VEXO ✦</h2>
 <div class="filters">
 <button class="active" onclick="filterItems('all',this)">الكل</button>
 <button onclick="filterItems('suit',this)">بدل</button>
@@ -77,5 +77,5 @@ window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(msg),"_blank");
 }
 render();
 </script>
-</body>
+<h2 style="text-align:center;font-size:30px">✦ ليه VEXO؟ ✦</h2><section class="features"><div class="feature"><div style="font-size:38px">👔</div><h3>خامات فاخرة</h3><p>قماش تقيل وتقفيل نضيف</p></div><div class="feature"><div style="font-size:38px">🚚</div><h3>توصيل سريع</h3><p>لكل المحافظات</p></div><div class="feature"><div style="font-size:38px">💵</div><h3>الدفع عند الاستلام</h3><p>ادفع وانت مطمن</p></div><div class="feature"><div style="font-size:38px">↩️</div><h3>استبدال المقاس</h3><p>لو المقاس مش مظبوط</p></div></section></body>
 </html>
